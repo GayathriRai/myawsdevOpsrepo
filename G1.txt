@@ -1,1 +1,7 @@
-Hello am using git
+Hello am using gitgit
+
+Now aaded new lines
+1
+2
+3
+4
